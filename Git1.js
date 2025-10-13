@@ -1,4 +1,4 @@
-let a=15
-let b=24
+let a=150
+let b=240
 let c=a+b;
 console.log(c);
